@@ -4,6 +4,12 @@ SoundRoute Pro is a Chrome extension that routes site audio to a selected output
 
 It applies per-site output routing by patching media playback paths in the page so new and existing sound sources are redirected to your chosen device.
 
+## Chrome Web Store
+
+Install from the Chrome Web Store:
+
+https://chromewebstore.google.com/detail/soundroute-pro/kmeibbjelnimoanpdncijflphfbebkkg
+
 ## What it supports
 
 - Works on major streaming sites such as Netflix, Spotify, YouTube, Prime Video, and HBO.
