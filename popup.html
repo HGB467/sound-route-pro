@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sound Route Pro</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="wrapper">
+      <h2>Sound Route Pro</h2>
+
+      <div id="permission-view" class="show">
+        <p>Please grant microphone access if prompted to detect a list of all possible devices</p>
+      </div>
+
+      <div id="main-view" class="hidden">
+        <div class="top-row">
+          <button id="scan-btn">Scan Devices</button>
+        </div>
+        <label for="deviceSelect">Output Device</label>
+        <select id="deviceSelect"></select>
+        <button id="apply-btn">Apply</button>
+        <p id="status"></p>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
